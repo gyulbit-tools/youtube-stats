@@ -671,7 +671,10 @@ def cmd_traffic(args):
 
 def api_errors():
     """주 요청 실패로 잡는 예외: ApiError(execute가 바꾼 것)와 HttpError(시험이 query를 바꿔 직접 올리는 것)."""
-    from googleapiclient.errors import HttpError
+    try:
+        from googleapiclient.errors import HttpError
+    except ImportError:  # 라이브러리가 없으면 HttpError가 올라올 일도 없다. except 절을 평가하다 traceback이 나지 않게 한다.
+        return (ApiError,)
 
     return (ApiError, HttpError)
 
