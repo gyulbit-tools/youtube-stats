@@ -80,4 +80,4 @@ python -B -m unittest discover -s tests -v
 The tests use simulated API responses and need the dependencies above.
 
 MIT license. See [LICENSE](LICENSE).
-Instagram: [@gyulbit.music](https://www.instagram.com/gyulbit.music/)
+Instagram: [@gyulbit.music](https://www.instagram.com/gyulbit.music/) · X: [@gyulbit_music](https://x.com/gyulbit_music) · YouTube: [@gyulbit_music](https://www.youtube.com/@gyulbit_music)
