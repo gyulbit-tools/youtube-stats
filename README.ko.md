@@ -80,3 +80,4 @@ python -B -m unittest discover -s tests -v
 테스트는 가짜 API 응답을 사용하며 위 Python 패키지가 필요합니다.
 
 MIT 라이선스입니다. [LICENSE](LICENSE)를 참고하세요.
+인스타그램: [@gyulbit.music](https://www.instagram.com/gyulbit.music/)
